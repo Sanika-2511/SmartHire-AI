@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Result | SmartHire AI</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="card">
+    <h2>Resume Match Result</h2>
+
+    <p style="text-align:center; font-size:18px;">
+        Applied Job: <strong>{{ job }}</strong>
+    </p>
+
+    <div class="result-score">
+        {{ score }}%
+    </div>
+
+    <div class="result-msg">
+        Match score calculated for testing purpose.
+    </div>
+
+    <a href="/" class="btn-submit" style="margin-top:20px;">Check Another Resume</a>
+</div>
+
+</body>
+</html>
+<!-- End of Path: SmartHireAIApp/templates/result.html -->
+ 

@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 380px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="file"], select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+    color: #777;
+}
+
+
+.result-score {
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.good {
+    color: #38a169;
+}
+
+.average {
+    color: #d69e2e;
+}
+
+.poor {
+    color: #e53e3e;
+}
+
+.result-msg {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background: #5a67d8;
+}

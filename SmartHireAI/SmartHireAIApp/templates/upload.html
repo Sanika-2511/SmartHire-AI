@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartHire AI</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="card">
+    <h2>SmartHire AI</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <label>Upload Resume (PDF)</label>
+        <input type="file" name="resume" required>
+
+        <label>Select Job</label>
+        <select name="job" required>
+            {% for job in jobs %}
+                <option value="{{ job.id }}">{{ job.title }}</option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Check Match</button>
+    </form>
+
+    <div class="footer-text">
+        AI-Powered Resume Screening
+    </div>
+</div>
+
+</body>
+</html>
